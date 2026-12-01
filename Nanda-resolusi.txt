@@ -1,4 +1,5 @@
 Belajar git dari dasar
 memahami tentang git
 belajar mengunakan branch
-menjelaskan git
+dasar memahami git
+dasar memahami branch
