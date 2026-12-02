@@ -6,5 +6,6 @@ Rencana Belajar
 -Belajar tentang dasar Branch
 *Belajar 123
 *Belajar 234
+ES324
 -ES21
 -ES34
