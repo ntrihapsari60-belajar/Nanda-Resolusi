@@ -4,5 +4,6 @@ Rencana Belajar
 -Belajar terlebih dahulu tentang branch 
 -Belajar tentang dasar github 
 -Belajar tentang dasar Branch
--ES21
 -ES34
+-ES345
+-ES421
