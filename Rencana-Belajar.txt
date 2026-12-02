@@ -1,0 +1,8 @@
+Rencana Belajar
+
+-Belajar terlebih dahulu tentang git
+-Belajar terlebih dahulu tentang branch 
+-Belajar tentang dasar github 
+-Belajar tentang dasar Branch
+-ES21
+-ES34
