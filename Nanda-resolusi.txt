@@ -3,3 +3,5 @@ memahami tentang git
 belajar mengunakan branch
 dasar memahami git
 dasar memahami branch
+Menambahkann branch 
+menambahkan master branch
